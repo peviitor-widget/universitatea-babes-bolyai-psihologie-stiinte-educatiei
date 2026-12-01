@@ -11,28 +11,11 @@
     "date": "2026-11-29T20:57:48.563Z",
     "status": "scraped",
     "tags": [
-      "Ascultare activă",
-      "Nevoi socio-emoționale"
+      "identificarea nevoilor socio-emotionale",
+      "ascultare activa"
     ],
-    "matchPercentage": 95,
-    "reason": "Postul de pedagog școlar cu zero ani experiență folosește direct ascultarea activă și identificarea nevoilor socio-emoționale."
-  },
-  {
-    "url": "https://www.educatieprivata.ro/cariere/alatura-te-echipei-liceului-teoretic-national",
-    "title": "Alătură-te Echipei Liceului Teoretic Național! @ Liceul Teoretic Național",
-    "company": "EDUCATIE PRIVATA SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.562Z",
-    "status": "scraped",
-    "tags": [
-      "Activități educative",
-      "Nevoi socio-emoționale"
-    ],
-    "matchPercentage": 92,
-    "reason": "Postul de profesor preșcolar cere un an de experiență, interes pentru psihologia dezvoltării și planificare de activități educative."
+    "matchPercentage": 85,
+    "reason": "Pedagog școlar: rol direct de consiliere și sprijin socio-emoțional al elevilor, domeniu educație și nivel entry (0 ani)."
   },
   {
     "url": "https://www.educatieprivata.ro/cariere/scoala-internationala-king-george-angajeaza-profesor-invatamant-primar-invatator",
@@ -45,11 +28,29 @@
     "date": "2026-11-29T21:16:40.562Z",
     "status": "scraped",
     "tags": [
-      "Management clasă",
+      "Managementul clasei",
       "Activități educative"
     ],
-    "matchPercentage": 85,
-    "reason": "Postul de învățător în învățământul primar folosește direct managementul clasei și elaborarea de activități educative, la nivel entry-level."
+    "matchPercentage": 70,
+    "reason": "Profesor învățământ primar într-o școală, rol educațional care folosește managementul clasei și elaborarea de activități educative."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3446982",
+    "title": "PROFESOR ÎN ÎNVATAMÂNTUL LICEAL, POSTLICEAL",
+    "company": "OLGA GUDYNN INTERNATIONAL SCHOOL SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.563Z",
+    "status": "scraped",
+    "tags": [
+      "managementul clasei",
+      "comunicarea cu adolescentii"
+    ],
+    "matchPercentage": 68,
+    "reason": "Post didactic în învățământ liceal (adolescenți), domeniu educație, nivel entry cu 0 ani experiență."
   },
   {
     "url": "https://www.educatieprivata.ro/cariere/gradinita-king-george-sector-6-angajeaza-educatoare-grupa-de-engleza",
@@ -63,26 +64,9 @@
     "status": "scraped",
     "tags": [
       "Activități educative",
-      "Management clasă"
+      "Dezvoltare socio-emoțională"
     ],
-    "matchPercentage": 85,
-    "reason": "Postul de educatoare implică direct elaborarea de activități educative și managementul grupei, fără cerințe de senioritate."
-  },
-  {
-    "url": "https://www.educatieprivata.ro/cariere/educatoare-si-invatatoare",
-    "title": "Educatoare și învățătoare @ Școala Primară King George",
-    "company": "EDUCATIE PRIVATA SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.562Z",
-    "status": "scraped",
-    "tags": [
-      "Management clasă",
-      "Activități educative"
-    ],
-    "matchPercentage": 85,
-    "reason": "Posturile de educatoare și învățătoare folosesc direct managementul clasei și activitățile educative, la nivel entry-level."
+    "matchPercentage": 63,
+    "reason": "Educatoare la grădiniță, rol educațional timpuriu care implică activități educative și dezvoltare socio-emoțională."
   }
 ]
