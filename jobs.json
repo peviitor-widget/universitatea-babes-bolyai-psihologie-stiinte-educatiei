@@ -11,28 +11,11 @@
     "date": "2026-11-29T20:57:48.563Z",
     "status": "scraped",
     "tags": [
-      "identificarea nevoilor socio-emotionale",
-      "ascultare activa"
+      "nevoi socio-emoționale",
+      "evaluarea progresului"
     ],
-    "matchPercentage": 85,
-    "reason": "Pedagog școlar: rol direct de consiliere și sprijin socio-emoțional al elevilor, domeniu educație și nivel entry (0 ani)."
-  },
-  {
-    "url": "https://www.educatieprivata.ro/cariere/scoala-internationala-king-george-angajeaza-profesor-invatamant-primar-invatator",
-    "title": "Școala Internațională King George angajează profesor învățământ primar (învățător)",
-    "company": "EDUCATIE PRIVATA SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.562Z",
-    "status": "scraped",
-    "tags": [
-      "Managementul clasei",
-      "Activități educative"
-    ],
-    "matchPercentage": 70,
-    "reason": "Profesor învățământ primar într-o școală, rol educațional care folosește managementul clasei și elaborarea de activități educative."
+    "matchPercentage": 82,
+    "reason": "Pedagog școlar entry-level, potrivire directă pe identificarea nevoilor socio-emoționale și evaluarea progresului."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3446982",
@@ -47,10 +30,27 @@
     "status": "scraped",
     "tags": [
       "managementul clasei",
-      "comunicarea cu adolescentii"
+      "comunicare adolescenți"
     ],
-    "matchPercentage": 68,
-    "reason": "Post didactic în învățământ liceal (adolescenți), domeniu educație, nivel entry cu 0 ani experiență."
+    "matchPercentage": 72,
+    "reason": "Predare la nivel liceal cu adolescenți, valorifică managementul clasei și comunicarea cu adolescenții."
+  },
+  {
+    "url": "https://www.educatieprivata.ro/cariere/educatoare-si-invatatoare",
+    "title": "Educatoare și învățătoare @ Școala Primară King George",
+    "company": "EDUCATIE PRIVATA SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.562Z",
+    "status": "scraped",
+    "tags": [
+      "activități educative",
+      "dezvoltare socio-emoțională"
+    ],
+    "matchPercentage": 66,
+    "reason": "Rol de educatoare/învățătoare în domeniul educației, cu activități educative și dezvoltare socio-emoțională."
   },
   {
     "url": "https://www.educatieprivata.ro/cariere/gradinita-king-george-sector-6-angajeaza-educatoare-grupa-de-engleza",
@@ -63,10 +63,45 @@
     "date": "2026-11-29T21:16:40.562Z",
     "status": "scraped",
     "tags": [
-      "Activități educative",
-      "Dezvoltare socio-emoțională"
+      "dezvoltare socio-emoțională",
+      "activități educative"
     ],
-    "matchPercentage": 63,
-    "reason": "Educatoare la grădiniță, rol educațional timpuriu care implică activități educative și dezvoltare socio-emoțională."
+    "matchPercentage": 65,
+    "reason": "Educatoare la grădiniță folosește activități educative și dezvoltare socio-emoțională, dar vizează vârste mici."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3446980",
+    "title": "PROFESOR ÎN ÎNVATAMÂNTUL PRIMAR",
+    "company": "OLGA GUDYNN INTERNATIONAL SCHOOL SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.563Z",
+    "status": "scraped",
+    "tags": [
+      "activități educative",
+      "nevoi socio-emoționale"
+    ],
+    "matchPercentage": 65,
+    "reason": "Profesor în învățământul primar, entry-level, cu activități educative și nevoi socio-emoționale."
+  },
+  {
+    "url": "https://www.educatieprivata.ro/cariere/scoala-internationala-king-george-angajeaza-profesor-invatamant-primar-invatator",
+    "title": "Școala Internațională King George angajează profesor învățământ primar (învățător)",
+    "company": "EDUCATIE PRIVATA SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.562Z",
+    "status": "scraped",
+    "tags": [
+      "managementul clasei",
+      "activități educative"
+    ],
+    "matchPercentage": 62,
+    "reason": "Profesor învățământ primar, domeniu educațional relevant parțial, dar vizează copii nu adolescenți."
   }
 ]
