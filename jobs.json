@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3466309",
+    "title": "SPECIALIST ÎN FORMARE",
+    "company": "CEMACON SA",
+    "location": [
+      "CLUJ-NAPOCA",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-09T19:51:21.559Z",
+    "status": "scraped",
+    "tags": [
+      "Formare",
+      "Activități educative"
+    ],
+    "matchPercentage": 72,
+    "reason": "Rol de specialist în formare relevant pentru educație/formare profesională, dar cere 3-5 ani experiență, depășind nivelul entry/junior."
+  }
+]
